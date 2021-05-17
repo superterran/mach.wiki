@@ -13,3 +13,5 @@ Be sure to install direnv first and [configure it](https://direnv.net/docs/hook.
 export MACH_DOCKER_USER=<docker_username>
 export MACH_DOCKER_PASS=<docker_password>
 ```
+
+Remember to ignore and not track `.envrc`!
