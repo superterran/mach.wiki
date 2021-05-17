@@ -11,6 +11,10 @@ Builds docker images and pushes them to a registry. Useful for maintaining multi
 Template includes are supported, they can use used by including `images/<image_name>/includes/<template.tpl>` and referencing them in your Dockerfile.tpl's with `{{ template "template.tpl"}}`
 
 Read the documentation above for more info on usage of templates, including how to do conditionals and loops. 
+
+## Building with Git Branches
+
+This command will also take into account which branch you were on in the working directory when building images. If it's in a branch other than `main`, it will additionally append the branch name to the build tag. In this way, you can provide a release structure for your images and can optionally test and verify new images for merging them into `main`.
  
 ## Configuration
 
