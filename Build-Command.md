@@ -18,7 +18,7 @@ This command will also take into account which branch you were on in the working
  
 ## Configuration
 
-```
+```yaml
 ---
 buildImageDirname: ./path/to/image/dir # image directory relative to the working dir, default is `images/`
 defaultGitBranch: main # the mainline git branch
