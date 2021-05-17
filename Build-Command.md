@@ -14,13 +14,14 @@ Read the documentation above for more info on usage of templates, including how 
 
 ## Building with Git Branches
 
-This command will also take into account which branch you were on in the working directory when building images. If it's in a branch other than `main`, it will additionally append the branch name to the build tag. In this way, you can provide a release structure for your images and can optionally test and verify new images for merging them into `main`.
+This command will also take into account which branch you were on in the working directory when building images. If it's in a branch other than `main`, it will additionally append the branch name to the build tag. In this way, you can provide a release structure for your images and can optionally test and verify new images for merging them into `main`. 
  
 ## Configuration
 
 ```
 ---
-buildImageDirname: ./path/to/image/dir
+buildImageDirname: ./path/to/image/dir # image directory relative to the working dir, default is `images/`
+defaultGitBranch: main # the mainline git branch
 ```
 requires docker credentials for pushing, refer to the configuration page in this wiki for more details
 
