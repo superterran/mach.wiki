@@ -6,7 +6,7 @@ Builds docker images and pushes them to a registry. Useful for maintaining multi
 
 ## Templating
 
-* golang templating package](https://gowebexamples.com/templates/)
+* [golang templating package](https://gowebexamples.com/templates/)
 
 Template includes are supported, they can use used by including `images/<image_name>/includes/<template.tpl>` and referencing them in your Dockerfile.tpl's with `{{ template "template.tpl"}}`
 
