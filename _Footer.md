@@ -1,1 +1,2 @@
-[MIT License](https://github.com/superterran/mach/blob/main/LICENSE) 2021 Doug Hatcher <superterran@gmail.com>
+[MIT License](https://github.com/superterran/mach/blob/main/LICENSE) 
+Doug Hatcher <superterran@gmail.com>
