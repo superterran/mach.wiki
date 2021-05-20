@@ -9,3 +9,5 @@ Flags:
 
 Global Flags:
       --config string   config file (default is loaded from working dir, or $HOME/.mach.yaml)
+
+**NOTE** that the restore command will also restore the .docker/machine/certs directory, which is desirable behavior in a lot of situations but since those certs are system-specifc you may end up breaking other certs. In future builds, certs will be manageable seperately either through a flag or as a different option
